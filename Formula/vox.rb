@@ -4,22 +4,22 @@ class Vox < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/vox-public/homebrew-tap/releases/download/v1.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:    "565936aa72713442084d2055b0a397d43dbb35a4709f20cf838ee876395570b7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:  "b3ee3d35d6263488d3e6bb9a010878b0ed08837e6cf04f6ce3991eebc8987c56"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:   "1d2496f97710647224a89e041fa554ece89a3b9b407cc3a5287b5d89b5068d2c"
-    sha256 cellar: :any_skip_relocation, tahoe:          "ac40e7499d2b3c5dc85781914a29d9107de1d95721c6fcc79746e526cc39e854"
-    sha256 cellar: :any_skip_relocation, sequoia:        "7e8fe8ec6521433eb4e1e953213f4c2238e12e6d007af31ad2fbe7bb26a4fd4a"
-    sha256 cellar: :any_skip_relocation, sonoma:         "9ec7c06f33b27bccf576f5eb487190e05b68b57c8de5d12db1f0588d2960fe60"
+    root_url "https://github.com/vox-public/homebrew-tap/releases/download/v1.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:    "03b9c8cb097ac6a228137c531bbd1654e3ab516290d60b45212dcb4927840d29"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:  "c7f45d48e3a9fd2c08f8fc05e3dfe3f249807222e7561f5ef33cab56f065f600"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma:   "93f9cfd3698a1471ea8b80e33415078141804d2b120eb0ddcec4385d8f0da3f0"
+    sha256 cellar: :any_skip_relocation, tahoe:          "5c298e1b484c822121e28a2bbd6cd11e79e747d09dacdf4e6e19b6e598f4e2dd"
+    sha256 cellar: :any_skip_relocation, sequoia:        "13d755c4fe4653186ad4311db7a9d66fe303606b52655790c6bd8ab9fdf33eb4"
+    sha256 cellar: :any_skip_relocation, sonoma:         "6c36d9054a7ca5b00fd7196e63f81731bea7b1a74d171231fd7b1acb1d709428"
   end
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vox-public/homebrew-tap/releases/download/v1.2.0/vox-v1.2.0-darwin-arm64.tar.gz"
-      sha256 "8d98ba28f213191ccfc0fa1c9999a7e7e7f844ece2c97240a34166d91650ae6c"
+      url "https://github.com/vox-public/homebrew-tap/releases/download/v1.3.0/vox-v1.3.0-darwin-arm64.tar.gz"
+      sha256 "cb8d3bb7eae1e1c3b425f67f1abc53a4bb2192529e4cf9ccb788d2d585610441"
     else
-      url "https://github.com/vox-public/homebrew-tap/releases/download/v1.2.0/vox-v1.2.0-darwin-x64.tar.gz"
-      sha256 "8fa342a8dce6ce4943e66d27b35770b1696a36cd93df1ff47076c04ad79980ae"
+      url "https://github.com/vox-public/homebrew-tap/releases/download/v1.3.0/vox-v1.3.0-darwin-x64.tar.gz"
+      sha256 "9ddb05022072576b3cdc3e1ac24cad6a2d100b876b8c323286f8cc6f16563b95"
     end
   end
 
